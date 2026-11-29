@@ -63,7 +63,7 @@ Detailed graphs, simulation settings and numerical results will be added as the 
 
 ### Initial Wing Configuration
 
-![Wing Geometry](Glider-Wing-Design/Screenshot 2026-09-04 164543.jpg)
+![Wing Geometry](https://github.com/EXPr1m3/engineering-portfolio/blob/4f7ae5128368c9988624d3df61c77d8a072fdda0/Glider-Wing-Design/Screenshot%202026-09-04%20164543.jpg)
 
 *Initial wing configuration used during the aerodynamic design study.*
 
