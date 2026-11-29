@@ -61,7 +61,11 @@ Detailed graphs, simulation settings and numerical results will be added as the 
 
 ## 06. Design Visualisation
 
-Wing geometry, CAD models, technical drawings and simulation screenshots will be added to this section as the project develops.
+### Initial Wing Configuration
+
+![Wing Geometry](Screenshot 2026-09-04 164543.jpg)
+
+*Initial wing configuration used during the aerodynamic design study.*
 
 ---
 
