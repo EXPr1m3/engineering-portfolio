@@ -19,15 +19,16 @@ This repository documents my engineering projects, design process, technical exp
 - Computational Fluid Dynamics
 - Engineering Innovation
 
+
 ## Engineering Projects
 
-### 01 — Glider Wing Aerodynamic Design
+### 01 | Glider Wing Aerodynamic Design
 
-An ongoing study of glider wing design, aerodynamic efficiency and performance analysis.
+Aerodynamic design and performance investigation of a high-efficiency glider wing using XFLR5.
 
-**Tools:** XFLR5, FreeCAD
+**Tools:** XFLR5 · FreeCAD
 
-[View Project](./Glider-Wing-Design/README.md)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-00C2D7?style=flat-square&logo=github&logoColor=111827)](./Glider-Wing-Design/README.md)
 
 ---
 
