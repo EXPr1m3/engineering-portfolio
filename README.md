@@ -28,7 +28,7 @@ Aerodynamic design and performance investigation of a high-efficiency glider win
 
 **Tools:** XFLR5 · FreeCAD
 
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-000000?style=flat-square&logo=github&logoColor=111827)](./Glider-Wing-Design/README.md)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-00C2D7?style=flat-square&logo=github&logoColor=111827)](./Glider-Wing-Design/README.md)
 
 ---
 
